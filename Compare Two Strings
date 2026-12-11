@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <string.h>
+
+int main()
+{
+    char s1[200], s2[200];
+    int result;
+
+    printf("Enter String 1: ");
+    scanf(" %199[^\n]", s1);
+
+    printf("Enter String 2: ");
+    scanf(" %199[^\n]", s2);
+
+    result = strcmp(s1, s2);
+
+    if(result == 0)
+        printf("Both strings are equal");
+
+    else if(result < 0)
+        printf("First string comes before second string");
+
+    else
+        printf("Second string comes before first string");
+
+    return 0;
+}
